@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고레에다 히로카즈</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="고레에다 히로카즈">
+        <meta property="og:description" content="고레에다 히로카즈의 신념과 영화">
+        <meta property="og:image" content="img/ogimg.png">
+</head>
+<body>
+    <!-- <h1>고레에다 히로카즈</h1> -->
+    <section>
+        <div class="box0 box1">
+        </div>
+        <div class="box0 box2">
+        </div>
+        <div class="box0 box3">
+        </div>
+        <div class="box0 box4">
+        </div>
+        <div class="box0 box5">
+        </div>
+    </section>
+    <section class="slide">
+        <ul>
+            <li class="s1"></li>
+            <li class="s2"></li>
+            <li class="s3"></li>
+            <li class="s4"></li>
+            <li class="s5"></li>
+            <li class="s6"></li>
+        </ul>
+    </section>
+    <script>
+        let i=0;
+        const slideLIST = document.querySelector('.slide ul');
+        function slidef() {
+            if (i < 5) {
+                i++;
+            } else {
+                i=0;
+            }
+            slideLIST.style.marginLeft = (-1440 * i) + 'px';
+        }
+        setInterval(slidef, 3000);
+    </script>
+</body>
+</html>
